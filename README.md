@@ -177,7 +177,7 @@ and [configuration expiry](https://docs.npmjs.com/trusted-publishers/#trusted-pu
 After npm setup, set the package/Cargo versions together and push a matching
 `v<version>` tag. The workflow waits for all five native builds and
 package checks, publishes platform packages first, then publishes the root
-package with provenance. A normal push to main does not publish to npm. No registry credentials
+package with provenance. A normal push to main neither builds nor publishes. No registry credentials
 are needed to build or test.
 
 ## License
